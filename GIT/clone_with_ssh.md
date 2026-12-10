@@ -85,5 +85,7 @@ ssh-keygen
 <img width="1917" height="592" alt="image" src="https://github.com/user-attachments/assets/2f8a1967-1a47-488e-ba0a-d70d5774772b" />
 <img width="1902" height="793" alt="image" src="https://github.com/user-attachments/assets/01628ca9-40d5-4c10-982a-9e31449a311f" />
 
+<img width="2526" height="1156" alt="image" src="https://github.com/user-attachments/assets/99199128-fb9b-472a-be8c-7628ba3f79ad" />
 
+<img width="2526" height="1156" alt="image" src="https://github.com/user-attachments/assets/bc3490c8-bc25-4fcd-82ba-ef5915a2f5e7" />
 
